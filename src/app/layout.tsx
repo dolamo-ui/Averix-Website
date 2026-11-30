@@ -14,7 +14,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
-  icons: { icon: '/assets/logo.png' },
   // Optional: Google Search Console "HTML tag" verification code (only the content value). Set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION in your host.
   verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } : undefined,
   openGraph: {
