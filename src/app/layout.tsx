@@ -16,6 +16,15 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   // Optional: Google Search Console "HTML tag" verification code (only the content value). Set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION in your host.
   verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } : undefined,
+  // Favicon shown in browser tabs and Google results — solid black background (no transparency).
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/assets/icon.png', type: 'image/png', sizes: '512x512' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: [{ url: '/assets/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
   openGraph: {
     type: 'website',
     siteName: 'Averix Games',
